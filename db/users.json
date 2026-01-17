@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "firstname": "Oybek",
+    "lastname": "Qushmurodov",
+    "email": "o5084589",
+    "createdAt": "2:06:22 PM"
+  },
+  {
+    "id": 2,
+    "firstname": "Oybek",
+    "lastname": "Qushmurodov",
+    "email": "o5084589",
+    "createdAt": "2:06:23 PM"
+  },
+  {
+    "id": 3,
+    "firstname": "Oybek",
+    "lastname": "Qushmurodov",
+    "email": "o5084589",
+    "createdAt": "2:06:52 PM"
+  },
+  {
+    "id": 4,
+    "firstname": "Oybek",
+    "lastname": "Qushmurodov",
+    "email": "o5084589",
+    "createdAt": "2:06:54 PM"
+  },
+  {
+    "id": 5,
+    "firstname": "Oybek",
+    "lastname": "Qushmurodov",
+    "email": "o5084589",
+    "createdAt": "2:06:54 PM"
+  },
+  {
+    "id": 6,
+    "firstname": "Oybek",
+    "lastname": "Qushmurodov",
+    "email": "o5084589",
+    "createdAt": "2:06:55 PM"
+  },
+  {
+    "id": 7,
+    "firstname": "Oybek",
+    "lastname": "Qushmurodov",
+    "email": "o5084589",
+    "createdAt": "2:06:55 PM"
+  },
+  {
+    "id": 8,
+    "firstname": "Oybek",
+    "lastname": "Qushmurodov",
+    "email": "o5084589",
+    "createdAt": "2:06:56 PM"
+  },
+  {
+    "id": 9,
+    "firstname": "Oybek",
+    "lastname": "Qushmurodov",
+    "email": "o5084589",
+    "createdAt": "2:06:56 PM"
+  },
+  {
+    "id": 10,
+    "firstname": "Oybek",
+    "lastname": "Qushmurodov",
+    "email": "o5084589",
+    "createdAt": "2:06:56 PM"
+  },
+  {
+    "id": 11,
+    "firstname": "Oybek",
+    "lastname": "Qushmurodov",
+    "email": "o5084589",
+    "createdAt": "2:06:56 PM"
+  },
+  {
+    "id": 12,
+    "firstname": "Oybek",
+    "lastname": "Qushmurodov",
+    "email": "o5084589",
+    "createdAt": "2:06:57 PM"
+  },
+  {
+    "id": 13,
+    "firstname": "Oybek",
+    "lastname": "Qushmurodov",
+    "email": "o5084589",
+    "createdAt": "2:06:57 PM"
+  },
+  {
+    "id": 14,
+    "firstname": "Oybek",
+    "lastname": "Qushmurodov",
+    "email": "o5084589",
+    "password": "123",
+    "createdAt": "2:08:42 PM"
+  },
+  {
+    "id": 15,
+    "firstname": "Oybek",
+    "lastname": "Qushmurodov",
+    "email": "o5084589",
+    "password": "123",
+    "createdAt": "2:40:41 PM"
+  }
+ 
+]
